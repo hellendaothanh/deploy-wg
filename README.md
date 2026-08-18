@@ -1,6 +1,14 @@
 # 🛡️ WireGuard VPN Server Manager (`deploy-wg.sh`)
 
+[🇻🇳 Tiếng Việt](README.md) | [🇬🇧 English](README.en.md)
+
+---
+
 Bộ công cụ quản lý máy chủ **WireGuard VPN** chuyên nghiệp, gọn nhẹ, tối ưu hóa hiệu năng $O(N)$, tương thích 100% chuẩn **POSIX Shell** (`sh`, `dash`, `bash`, `ash`, `zsh`) trên Linux (Ubuntu/Debian, CentOS/RHEL/AlmaLinux, Arch), FreeBSD và macOS.
+
+Hỗ trợ đầy đủ cả hai phiên bản ngôn ngữ:
+- **Tiếng Việt**: `deploy-wg.sh`, `install-wg.sh`, `README.md`
+- **English**: `deploy-wg.en.sh`, `install-wg.en.sh`, `README.en.md`
 
 ---
 
@@ -18,6 +26,7 @@ Bộ công cụ quản lý máy chủ **WireGuard VPN** chuyên nghiệp, gọn 
 - 📝 **Audit Log (Nhật ký thao tác)**: Ghi vết đầy đủ mọi hành động thêm, xóa, cập nhật, người thực hiện và thời gian vào file `deploy-wg.log`.
 - ⏳ **Hỗ trợ Client có thời hạn (Expiry)**: Tự động xóa các tài khoản VPN khi hết hạn.
 - 🖥️ **Giao diện Menu trực quan & Dòng lệnh (CLI) linh hoạt**: Hỗ trợ giao diện đồ họa Terminal (`whiptail` / `dialog`) và Menu text thuần.
+- 🌐 **Hỗ trợ Song Ngữ (Bilingual)**: Cung cấp đầy đủ script tiếng Việt (`deploy-wg.sh`) và tiếng Anh (`deploy-wg.en.sh`).
 
 ---
 
@@ -25,7 +34,11 @@ Bộ công cụ quản lý máy chủ **WireGuard VPN** chuyên nghiệp, gọn 
 
 ### 1. Tự động cài đặt WireGuard:
 ```bash
+# Tiếng Việt
 sudo ./deploy-wg.sh --install-wg
+
+# Hoặc Tiếng Anh (English)
+sudo ./deploy-wg.en.sh --install-wg
 ```
 
 ### 2. Khởi tạo file cấu hình máy chủ:
@@ -45,6 +58,9 @@ sudo ./deploy-wg.sh -if wg1 -i
 ```bash
 # Mở Menu quản lý cho interface mặc định (wg0)
 sudo ./deploy-wg.sh -m
+
+# Mở Menu quản lý tiếng Anh
+sudo ./deploy-wg.en.sh -m
 
 # Mở Menu quản lý cho interface wg1
 sudo ./deploy-wg.sh -if wg1 -m
@@ -173,7 +189,12 @@ SEQNO="12"
 ## 📁 Cấu Trúc Thư Mục & File Tạo Ra
 
 ```text
-├── deploy-wg.sh                # Script quản trị chính
+├── deploy-wg.sh                # Script quản trị chính (Tiếng Việt)
+├── deploy-wg.en.sh             # Script quản trị chính (English)
+├── install-wg.sh               # Script cài đặt WireGuard (Tiếng Việt)
+├── install-wg.en.sh            # Script cài đặt WireGuard (English)
+├── README.md                   # Tài liệu hướng dẫn Tiếng Việt
+├── README.en.md                # Tài liệu hướng dẫn English
 ├── deploy-wg.conf              # Cấu hình tập trung máy chủ wg0
 ├── deploy-wg1.conf             # Cấu hình máy chủ wg1 (nếu dùng Multi-Hub)
 ├── deploy-wg.log               # Nhật ký thao tác (Audit Log)
